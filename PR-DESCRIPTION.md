@@ -5,10 +5,10 @@
 **Title:** `[Hackathon #5] feat(apps): add regimedesk (v0.1.0, MIT, openminion==0.1.25)`
 **Adds:** `apps/regimedesk/` (this project directory, verbatim)
 
-Placeholders to fill at submission time:
-- `{{REPO_URL}}` — Sam's public GitHub repo (suggested: https://github.com/swarnnim/regimedesk)
-- `{{BUIDL_URL}}` — DoraHacks BUIDL link (https://dorahacks.io/build/<id>)
-- `{{VIDEO_URL}}` — demo video link (also committed at `video/regimedesk-demo.mp4`)
+Placeholders:
+- `{{REPO_URL}}` — filled: https://github.com/swarnnim/regimedesk
+- `{{BUIDL_URL}}` — DoraHacks BUIDL link (https://dorahacks.io/build/<id>), fill at submission time
+- `{{VIDEO_URL}}` — filled: https://github.com/swarnnim/regimedesk/blob/main/video/regimedesk-demo.mp4 (also committed at `video/regimedesk-demo.mp4`)
 
 ---
 
@@ -25,8 +25,8 @@ be run every morning.
 
 ### Links
 
-- **Standalone public repository:** {{REPO_URL}}
-- **Demo video (2–3 min):** {{VIDEO_URL}} — same file in the repo at
+- **Standalone public repository:** https://github.com/swarnnim/regimedesk
+- **Demo video (2–3 min):** https://github.com/swarnnim/regimedesk/blob/main/video/regimedesk-demo.mp4 — same file in the repo at
   `video/regimedesk-demo.mp4`
 - **DoraHacks Build:** {{BUIDL_URL}}
 - **Required hackathon docs in this directory:**
@@ -60,8 +60,9 @@ typed output, delegation, diagnostics.
   (`regimedesk-scripted-1`) over the documented OpenAI-compatible
   provider route, so the run reproduces offline at $0 with every SDK
   block executing for real. Live-model switches (Cortensor Portal,
-  OpenRouter, Z.ai, Ollama) are one flag; the demo video shows a
-  live-model run.
+  OpenRouter, Z.ai, Ollama) are one flag; the demo video shows the
+  scripted-provider run against live CoinMarketCap data and explains
+  the one-flag switch to a hosted live model.
 - Tests: **51 passing** (`python -m unittest discover -s tests`),
   including full offline integration runs (approved save, memory
   recall across runs, denied-save honesty).
