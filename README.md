@@ -9,6 +9,13 @@ saves the briefing only after operator approval.
 
 Built for **Cortensor Hackathon #5** by Swarnnim Agnihotri.
 
+## Demo
+
+- **Demo video (2:19):** [`video/regimedesk-demo.mp4`](video/regimedesk-demo.mp4)
+  — a live-data run (Risk-Off verdict, skeptic note, approval gate on screen).
+- **DoraHacks Build:** https://dorahacks.io/build/53656
+- **Working example:** [`examples/sample-briefing.md`](examples/sample-briefing.md)
+
 ## What a run produces
 
 ```markdown
@@ -167,6 +174,11 @@ examples/           Real generated briefing from a live-data run
 ```
 
 ## Safety and honesty rules
+
+- Security note: credentials are read from environment variables only;
+  no keys, tokens, or private data are stored in this repository or in
+  saved briefings, and security-sensitive findings belong in a private
+  report to the hackathon team, not in public issues.
 
 - The write tool is approval-gated; denying approval persists nothing
   and the briefing says so.
